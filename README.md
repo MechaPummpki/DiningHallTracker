@@ -1,4 +1,5 @@
 ## DiningHallTracker
+A simple program that shows the meals for the week of Purdue University's dining halls
 ## Problem:  
 I've used the Purdue BoilerBites app for a while now, and it feels very clunky to use and a bit annoying to navigate. I want to make it easier for people to navigate the menus and see what food is available.  
 ## Solution:  
@@ -27,4 +28,11 @@ API: http://api.hfs.purdue.edu/menus/v2/locations/<Dining Court>/<MM-DD-YYYY>/
 ## Eisenhower Matrix:   
 <img width="460" height="347" alt="Screenshot 2026-11-29 at 6 21 45 AM" src="https://github.com/user-attachments/assets/e4cf08f6-79aa-4416-a30c-868ca83511db" />
 
+## Setup
 
+## Usage
+
+## Roadmap
+
+##
+Gustavo Sanchez, https://github.com/MechaPummpki
