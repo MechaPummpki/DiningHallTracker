@@ -25,6 +25,6 @@ API: http://api.hfs.purdue.edu/menus/v2/locations/<Dining Court>/<MM-DD-YYYY>/
 - Select between breakfast, lunch, and dinner
 - Format with a UI library
 ## Eisenhower Matrix:   
+<img width="460" height="347" alt="Screenshot 2026-11-29 at 6 21 45 AM" src="https://github.com/user-attachments/assets/e4cf08f6-79aa-4416-a30c-868ca83511db" />
 
-[Eisenhower Matrix.pdf](https://github.com/user-attachments/files/34255943/Eisenhower.Matrix.pdf)
 
