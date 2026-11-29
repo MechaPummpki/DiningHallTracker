@@ -3,6 +3,8 @@
 I've used the Purdue BoilerBites app for a while now, and it feels very clunky to use and a bit annoying to navigate. I want to make it easier for people to navigate the menus and see what food is available.  
 ## Solution:  
 I want to solve the problem I have with the BoilerBites app by making a program that can scrape the dining hall sites and display the entire menu for the week, while allowing you to cycle through breakfast, lunch, and dinner easily and displaying your selected list of favorites at the top.  
+<img width="791" height="325" alt="SystemDiagram" src="https://github.com/user-attachments/assets/2a9573ec-2bef-4f00-a290-705a735d5af9" />
+
 ## Tech Stack:  
 Language: Python   
 
